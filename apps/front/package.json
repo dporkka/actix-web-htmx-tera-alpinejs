@@ -1,0 +1,5 @@
+{
+  "name": "front",
+  "module": "index.js",
+  "type": "module"
+}
